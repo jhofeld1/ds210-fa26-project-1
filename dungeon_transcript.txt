@@ -1,17 +1,5015 @@
-Paste your bashcrawl session below the line.
+Script started on Thu Sep 17 14:03:05 2026
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 bashcrawl % [K[?2004hccd et ntrance[?2004l
 
-Everything you typed and everything the dungeon printed back, from the moment you
-started to the moment you finished. Do not tidy it up. Wrong turns, typos and dead
-ends are all fine, and demonstrate your real effort and process.
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 entrance % [K[?2004hccat[?2004l
 
-To get the text out of your terminal:
+cat scroll
+cat scroll
 
-  On Mac, press command-S and save the window's contents to a file.
 
-  On Git Bash, right-click inside the window and choose Select All, then
-  right-click again and choose Copy.
 
-Then paste it below the line. Do not close the terminal before you have saved.
-There is no way to get the session back afterwards.
 
---------------------------------------------------------------------------------
+
+
+\ \ ^C
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 entrance % [K[?2004hccat scroll[?2004l
+
+
+It is pitch black in these catacombs.
+You have a magickal spell that lists all items in a room.
+
+To see in the dark, type:     ls
+To move around, type:         cd <directory>
+
+Try looking around this room.
+Then move into one of the next rooms.
+
+EXAMPLE:
+
+$ ls
+$ cd cellar
+
+Remember to cast ``ls`` when you get into the next room!
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 entrance % [K[?2004hlls[?2004l
+
+cellar	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 entrance % [K[?2004hccd cellae r[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hlls[?2004l
+
+armoury		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hccd treasure[?2004l
+
+cd: not a directory: treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hlls -a[?2004l
+
+.		..		armoury		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hccd armoury[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hlls[?2004l
+
+chamber		potion		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hccd c  lls -a[?2004l
+
+.		chamber		scroll
+..		potion		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hccd chamber[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hlls[?2004l
+
+scroll		spell		statue		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hlls pa  a -a[?2004l
+
+.		scroll		statue
+..		spell		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccd statue[?2004l
+
+cd: not a directory: statue
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccd spell[?2004l
+
+cd: not a directory: spell
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccd treasure[?2004l
+
+cd: not a directory: treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccd pot tiom n[?2004l
+
+cd: no such file or directory: potion
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hppwd[?2004l
+
+/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hlls -a[?2004l
+
+.		scroll		statue
+..		spell		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccd .[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccd scroll[?2004l
+
+cd: not a directory: scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccdc  ccat scroll[?2004l
+
+
+# You seem to have reached the end of this hall.
+#
+# Turn back and try another path.
+#
+# Remember, to back track one directory, you type:
+#
+# cd ..
+#
+# If you are drawing a map of your progress,
+# you can always get the name of your working
+# directory with this command:
+#
+# pwd
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccac  ccd chamber[?2004l
+
+cd: no such file or directory: chamber
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hlls -a[?2004l
+
+.		scroll		statue
+..		spell		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccat treasure[?2004l
+
+#!/usr/bin/env bash
+#
+# If you are reading this, you have wandered out of bounds
+# and are reading the code that drives the game.
+#
+#                    Congratulations!
+#
+# Learning Linux is all about curiosity, so read this code and see
+# if you can figure out what it does.
+#
+# When you're ready to continue playing the game, though, stick to
+# the scrolls. If you're stuck, go to Gitlab and create an issue.
+# We're happy to provide hints.
+#
+echo
+if ! grep  --quiet --only-matching coins <<< $I; then
+    cat << EOF
+You have found a stash of **coins**!  They are old and worn
+with age,  but they still gleam in the magickal light
+emanating from your eyes.
+
+Prefix this item to your inventory:
+
+export I=coins,\$I
+
+Remember, you can check your inventory:
+
+echo \$I
+
+EOF
+else
+    echo "This treasure has already been taken."
+    echo
+fi
+
+
+Last login: Wed Sep 16 14:34:40 on ttys000
+(base) jhofe1@Jonahs-MacBook-Air-2 ~ % git clone https://github.com/jhofeld1/ds210-fa26-project-1.git
+Cloning into 'ds210-fa26-project-1'...
+remote: Enumerating objects: 12, done.
+remote: Counting objects: 100% (12/12), done.
+remote: Compressing objects: 100% (12/12), done.
+remote: Total 12 (delta 0), reused 11 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (12/12), 13.07 KiB | 956.00 KiB/s, done.
+(base) jhofe1@Jonahs-MacBook-Air-2 ~ % cd bashcrawl
+cd: no such file or directory: bashcrawl
+(base) jhofe1@Jonahs-MacBook-Air-2 ~ % git clone https://github.com/rust4ds/bashcrawl.git
+Cloning into 'bashcrawl'...
+remote: Enumerating objects: 1538, done.
+remote: Counting objects: 100% (1538/1538), done.
+remote: Compressing objects: 100% (845/845), done.
+remote: Total 1538 (delta 666), reused 1538 (delta 666), pack-reused 0 (from 0)
+Receiving objects: 100% (1538/1538), 244.68 KiB | 971.00 KiB/s, done.
+Resolving deltas: 100% (666/666), done.
+(base) jhofe1@Jonahs-MacBook-Air-2 ~ % cd bashcrawl
+(base) jhofe1@Jonahs-MacBook-Air-2 bashcrawl % cat README.md
+# Welcome!
+
+> ## About this fork
+>
+> This is Boston University **CDS 210**'s fork of
+> [slackermedia/bashcrawl](https://gitlab.com/slackermedia/bashcrawl), used for
+> Project 1, Checkpoint 1. It is licensed GPLv3, the same as upstream.
+>
+> Changes from upstream, all made 2026-09-10:
+>
+> - `entrance/.rift/spire/mezzanine/.elevator/display`: reduced the number of floors in the elevator to speed up the trip.
+> - `entrance/.vault/stronghold/scroll` and `cellar/armoury/chamber/spell` had different spellings of the same word, now consistent.
+> - `entrance/.rift/spire/mezzanine/.elevator/.satellite/notebook`: adds a hint to strongly reduce the size of the space.
+
+
+
+This is a game to teach you the basics of using a POSIX (Linux, BSD, UNIX) terminal.
+
+## Download and unpack
+
+If you haven't downloaded Bashcrawl yet, go to https://gitlab.com/slackermedia/bashcrawl/-/releases and download the `Source code (zip)` file.
+
+Once the ZIP file has been downloaded to your computer, unzip it as usual.
+
+Now it's time to try it out on your computer.
+
+## Try it on your computer
+
+To start playing, open a terminal.
+
+Type the letters `cd` (just the letters and a space, not the quote marks) into the terminal...
+
+Then a space (press the spacebar)...
+
+Then drag and drop the `entrance` directory from this folder into your terminal.
+
+If your terminal asks you what you want to do with what you have just dragged into it, select "Paste location".
+If it doesn't ask, then expect it to paste the file path of the folder you just dragged into it.
+
+You now have something like this in your terminal window:
+
+```
+$ cd /home/your_username/Downloads/bashcrawl/entrance
+```
+
+(The exact path to the entrance varies, depending on where you saved the file, so it's OK if it looks a little different on your computer.)
+
+Press RETURN on your keyboard.
+
+Your first move is very important.
+Type this into your terminal:
+
+```
+cat scroll
+```
+
+You are now playing the game.
+May the gods save you.
+
+## Restarting the game
+
+If you want a fresh start, the easiest way to start over is to trash the `bashcrawl` folder and unzip a fresh copy.
+
+## Try it online with mybinder
+
+- Follow this link: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gl/slackermedia%2Fbashcrawl/HEAD).
+- Wait a few seconds to a minute until the launcher appears.
+- Click on the Terminal icon.
+
+Note: mybinder sessions are temporary; the game is reinitialized each
+time you disconnect.
+[Learn more about the mybinder service](https://mybinder.readthedocs.io/en/latest/).
+
+## NOTES FOR macOS X
+
+It appears that there is a problem with the standard `Archive Utility` that is called from `Finder` when a zip archive is double-clicked to extract to the current folder, if you're downloading the archive from GitLab rather than using git's `clone` facility to download the game.  You may find that all of the files in the destination folder are set to be executable.  This will cause great confusion as you play the game as intended, because every plain text file will be indistiguishable from executable scripts.  Here's how to avoid this problem:
+
+1.  Open your favorite terminal emulator app (for example, `Terminal.app` or `iTerm2`).
+1.  Navigate to the directory where you want to unpack the zip archive:
+    ```
+    cd /path/to/destination
+    ```
+    Replace `/path/to/destination` with the relative (does not start with slash `/`) or absolute (starts with slash `/`) path to your desired destination.
+1.  Type `unzip ` (that's `unzip` followed by a *space*)
+1.  From the `Finder`, drag the `bashcrawl-master.zip` to your terminal emulator window.  The absolute path to your downloaded archive is pasted into your terminal window, leaving you with:
+    ```
+    unzip /Users/your_username/Downloads/bashcrawl-master.zip
+    ```
+1.  Press RETURN on your keyboard to unpack the contents of the zip archive.
+1.  In the terminal window, change directory to `bashcrawl-master/entrance`:
+    ```
+    cd bashcrawl-master/entrance
+    ```
+
+Now you're in the game!  Have fun!
+(base) jhofe1@Jonahs-MacBook-Air-2 bashcrawl % script /dungeon_transcript.txt
+script: /dungeon_transcript.txt: Read-only file system
+(base) jhofe1@Jonahs-MacBook-Air-2 bashcrawl % script ~/dungeon_transcript.txt
+Script started, output file is /Users/jhofe1/dungeon_transcript.txt
+(base) jhofe1@Jonahs-MacBook-Air-2 bashcrawl % cd entrance
+(base) jhofe1@Jonahs-MacBook-Air-2 entrance % cat
+cat scroll
+cat scroll
+
+
+
+
+
+
+^C
+(base) jhofe1@Jonahs-MacBook-Air-2 entrance % cat scroll
+
+It is pitch black in these catacombs.
+You have a magickal spell that lists all items in a room.
+
+To see in the dark, type:     ls
+To move around, type:         cd <directory>
+
+Try looking around this room.
+Then move into one of the next rooms.
+
+EXAMPLE:
+
+$ ls
+$ cd cellar
+
+Remember to cast ``ls`` when you get into the next room!
+
+(base) jhofe1@Jonahs-MacBook-Air-2 entrance % ls
+cellar	scroll
+(base) jhofe1@Jonahs-MacBook-Air-2 entrance % cd cellar
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % ls
+armoury		scroll		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % cd treasure
+cd: not a directory: treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % ls -a
+.		..		armoury		scroll		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % cd armoury
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % ls
+chamber		potion		scroll		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % ls -a
+.		chamber		scroll
+..		potion		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % cd chamber
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % ls
+scroll		spell		statue		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % ls -a
+.		scroll		statue
+..		spell		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd statue
+cd: not a directory: statue
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd spell
+cd: not a directory: spell
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd treasure
+cd: not a directory: treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd potion
+cd: no such file or directory: potion
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % pwd
+/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % ls -a
+.		scroll		statue
+..		spell		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd .
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd scroll
+cd: not a directory: scroll
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cat scroll
+
+# You seem to have reached the end of this hall.
+#
+# Turn back and try another path.
+#
+# Remember, to back track one directory, you type:
+#
+# cd ..
+#
+# If you are drawing a map of your progress,
+# you can always get the name of your working
+# directory with this command:
+#
+# pwd
+
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd chamber
+cd: no such file or directory: chamber
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % ls -a
+.		scroll		statue
+..		spell		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cat treasure
+#!/usr/bin/env bash
+#
+# If you are reading this, you have wandered out of bounds
+# and are reading the code that drives the game.
+#
+#                    Congratulations!
+#
+# Learning Linux is all about curiosity, so read this code and see
+# if you can figure out what it does.
+#
+# When you're ready to continue playing the game, though, stick to
+# the scrolls. If you're stuck, go to Gitlab and create an issue.
+# We're happy to provide hints.
+#
+echo
+if ! grep  --quiet --only-matching coins <<< $I; then
+    cat << EOF
+You have found a stash of **coins**!  They are old and worn
+with age,  but they still gleam in the magickal light
+emanating from your eyes.
+
+Prefix this item to your inventory:
+
+export I=coins,\$I
+
+Remember, you can check your inventory:
+
+echo \$I
+
+EOF
+else
+    echo "This treasure has already been taken."
+    echo
+fi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Hmm, that didn't work.
+# Remember, when files end in a *
+# it means they are applications.
+# Try this:
+#
+# ./treasure
+
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % ./treasure  
+
+You have found a stash of **coins**!  They are old and worn
+with age,  but they still gleam in the magickal light
+emanating from your eyes.
+
+Prefix this item to your inventory:
+
+export I=coins,$I
+
+Remember, you can check your inventory:
+
+echo $I
+
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % export I=coins, $I
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % echo $I
+coins,
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cat scroll
+
+# You seem to have reached the end of this hall.
+#
+# Turn back and try another path.
+#
+# Remember, to back track one directory, you type:
+#
+# cd ..
+#
+# If you are drawing a map of your progress,
+# you can always get the name of your working
+# directory with this command:
+#
+# pwd
+
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cat statue
+#!/usr/bin/env bash
+#
+# If you are reading this, you have wandered out of bounds
+# and are reading the code that drives the game.
+#
+#                    Congratulations!
+#
+# Learning Linux is all about curiosity, so read this code and see
+# if you can figure out what it does.
+#
+# When you're ready to continue playing the game, though, stick to
+# the scrolls. If you're stuck, go to Gitlab and create an issue.
+# We're happy to provide hints.
+#
+
+#import global functions from toplevel directory
+FUNCTIONS=$(pwd)
+FUNCTIONS=${FUNCTIONS%entrance*}entrance/.functions
+. $FUNCTIONS
+
+# this runs after the statue has been "destroyed"
+# and this file has been renamed to 'pieces'
+if [ "$0" = "./pieces" ]; then
+    cat << EOF
+You sift through the pieces of a shattered statue.
+
+You find nothing of interest in the statue's remains.
+
+EOF
+    exit 1
+fi
+
+# start the statue encounter
+cat << EOF
+A rugged statue stands in the corner of the room.
+
+EOF
+printf "Do you approach it? y/n  "
+
+read RESP
+
+if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
+    cat << EOF
+The statue springs to life, rumbling:
+
+WHO DARES INTRUDE UPON THE CHAMBER OF SPIRITS?
+
+It thrusts a fist at you, hitting you for 5 damage.
+
+EOF
+
+    # this does not change the user's HP,
+    # it only calculates it after damage
+    let "HP=HP-5"
+    if [ "$HP" -le 0 ]; then
+        cat << EOF
+You have been slain by the statue.
+
+GAME OVER!
+
+EOF
+        gameover
+        exit 1
+    fi
+
+    perl -pe 's/coins/diamonds/' -i ./treasure
+    printf "Do you have a sword? y/n  "
+    read RESP
+    if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
+       if grep  --quiet --only-matching 'sword' <<< $I; then
+           cat <<EOF
+You strike the statue and it breaks to pieces!
+
+However, you have taken damage.
+Deduct 5 from your HP variable:
+
+let "HP=HP-5"
+
+EOF
+           mv statue pieces
+       else
+           cat << EOF
+No you don't!  Run!
+You have taken damage from the animated statue.
+Deduct 5 from your HP variable:
+
+let "HP=HP-5"
+
+EOF
+           rm treasure
+           rm spell
+      fi
+    else
+        cat <<EOF
+Run!
+You have taken damage from the animated statue.
+Deduct 5 from your HP variable:
+
+let "HP=HP-5"
+
+EOF
+   fi
+else
+    cat << EOF
+You cautiously avoid the statue, recalling stories of living
+stone lying in wait, deep within haunted catacombs.
+
+EOF
+
+fi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Hmm, that didn't work.
+# Remember, when files end in a *
+# it means they are applications.
+# Try this:
+#
+# ./statue
+
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % ./statue
+A rugged statue stands in the corner of the room.
+
+Do you approach it? y/n  y
+The statue springs to life, rumbling:
+
+WHO DARES INTRUDE UPON THE CHAMBER OF SPIRITS?
+
+It thrusts a fist at you, hitting you for 5 damage.
+
+You have been slain by the statue.
+
+GAME OVER!
+
+(base) jhofe1@Jonahs-MacBook-Air-2 entrance % echo $I
+
+(base) jhofe1@Jonahs-MacBook-Air-2 entrance % cd cellar
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % cat scroll
+
+# Illusions are strong here.
+# It is difficult to tell what is a doorway and what is an object.
+#
+# The magic spell you use to look can be augmented.
+#
+# From now on, cast your spell like this:
+#
+# ls -F
+#
+# Directories (the rooms of these catacombs) end with a / symbol.
+#
+# Encounters (programs) end with a * symbol.
+#
+# You can avoid having to type `ls -F` every time by running the
+# following:
+#
+# alias ls='ls -F'
+#
+# This is known as a shell or command alias.  With this alias,
+# typing simply ls by itself will run ls -F. Try it out!
+#
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % alias ls = 'ls -F'
+zsh: bad assignment
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % ls -a
+.		..		armoury		scroll		treasure
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % ls =F
+zsh: F not found
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % ls -F
+armoury/	scroll		treasure*
+(base) jhofe1@Jonahs-MacBook-Air-2 cellar % cd armoury
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % ls -F
+chamber/	potion*		scroll		treasure*
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % cat treasure
+#!/usr/bin/env bash
+#
+# If you are reading this, you have wandered out of bounds
+# and are reading the code that drives the game.
+#
+#                    Congratulations!
+#
+# Learning Linux is all about curiosity, so read this code and see
+# if you can figure out what it does.
+#
+# When you're ready to continue playing the game, though, stick to
+# the scrolls. If you're stuck, go to Gitlab and create an issue.
+# We're happy to provide hints.
+#
+
+ITEM=sword
+
+if ! grep --quiet "$ITEM" <<< "$I" ; then
+    cat << EOF
+You have found a gleaming silver **sword**!  You marvel at
+its craftsmanship, and you recall tales from your childhood
+of the great mystic king Rannismir who bore such a sword to
+protect the kingdom from the undead.
+
+Add this item to your inventory:
+
+export I=$ITEM,\$I
+
+Remember, you can check your inventory:
+
+echo \$I
+
+EOF
+    mv ../../.chapel ../../chapel 2>/dev/null
+    mv ../../.vault ../../vault 2>/dev/null
+    mv ../../.scrap ../../scrap 2>/dev/null
+else
+    echo "This treasure has already been taken."
+fi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Hmm, that didn't work!
+#
+# Maybe the scroll can provide a clue.
+
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % cat scroll
+
+# You can interact with items in the room (they end with a *)
+# by running them as a command (a shell script).
+#
+# For example, to collect treasure:
+#
+# ./treasure
+#
+# The . (dot) means *don't move*, and the name of the 
+# script makes the code run.  This is known as a 
+# relative path, and the . means the current room
+# (directory).
+#
+# You may have left treasure in the previous room.
+# Go back to a previous directory with two dots,
+# which means *take a step back*.
+#
+# EXAMPLE:
+#
+# cd ..
+
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % ./potion
+You have found a potion bottle of swirling
+green liquid. Do you want to drink it?  y/n
+
+y
+The taste of a rustic green plant fills your mouth.  It
+warms and strengthens you.
+
+Create a variable for your health points (HP).  You have
+15HP:
+
+export HP=15
+
+You can check your health at any time:
+
+echo $HP
+
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % export HP=15
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % echo $HP
+15
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % ./treasure
+You have found a gleaming silver **sword**!  You marvel at
+its craftsmanship, and you recall tales from your childhood
+of the great mystic king Rannismir who bore such a sword to
+protect the kingdom from the undead.
+
+Add this item to your inventory:
+
+export I=sword,$I
+
+Remember, you can check your inventory:
+
+echo $I
+
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % export I=sword, $I
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % echo $I
+sword,
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % export I=sword,$I
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % echo $I
+sword,sword,                                                                   
+ungeon.rs
+cat: /Users/jhofe1/ds210-fa26-project-1/src/dundungeon.rs: No such file or directory                                         /Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs  
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 1: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 2: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 3: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 4: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 5: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 6: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 7: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 10: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 11: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 11: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 13: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 14: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 14: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 16: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 17: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 17: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 19: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 20: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 20: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 22: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 23: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 23: str: command not found                                           cat /Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs cat /Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs
+//! What you found in the dungeon.
+//!
+//! Fill in each constant with the answer you found while playing bashcrawl.
+//! Do not rename them and do not change their types: the tests look them up by
+//! name.
+//!
+//! Capitalization and extra spaces do not matter, but spelling does.
+#![allow(dead_code)]
+
+/// The magick teacher who taught you to read runes. Include the epithet.
+pub const TEACHER: &str = "";
+
+/// The kind of animal waddling around the aviary. One word, singular.
+pub const AVIARY_ANIMAL: &str = "";
+
+/// The name the writing on the wall gives the nursery. Five words.
+pub const NURSERY_NAME: &str = "";
+
+/// The object in the stronghold whose material form you have to free. One word.
+pub const STRONGHOLD_TREASURE: &str = "";
+
+/// The name of the thing waiting in the pit. One word.
+pub const FINAL_BOSS: &str = "";
+(base) jhofe1@Jonahs-MacBook-Air-2 armoury % exit
+
+Saving session...
+...copying shared history...
+...saving history...truncating history files...
+...completed.
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % script -a ~/dungeon_transcript.txt
+Script started, output file is /Users/jhofe1/dungeon_transcript.txt
+Restored session: Thu Sep 17 14:28:37 EDT 2026
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % cd ~/bashcrawl/entrance
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % alias ls= "ls -F"
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % la -a
+zsh: command not found: la
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls -a
+zsh: command not found: -a
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % unalias ls 
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls -a
+.		.functions	cellar		scrap		vault
+..		.rift		chapel		scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % alias ls='ls -F'
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % cd cellar
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % ./treasure
+You have found an emerald **amulet**!
+
+To collect treasure, you must have a variable to hold your inventory.
+
+Create a variable and add your treasure to it like this:
+
+export I=amulet,$I
+
+You can always check your wealth with this command:
+
+echo $I
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % export I=amulet,$I
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % echo $I
+amulet,coins,
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % cd ..
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls -a
+./		.functions	cellar/		scrap		vault/
+../		.rift/		chapel/		scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % cat scrap
+
+# Descend, bold traveller, into the dungeons of POSIX
+# which the shadow of Scartaris touches,
+# and you will learn the magickal incantations
+# of the Wildebeest.
+#
+# I have done this, in the place of the singing flame:
+#
+# ln -s ../../../../.rift portal
+#
+# [signed] Arnnisen the Gray
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % cd chapel
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % ls -aF
+./		altar*		graveyard/
+../		courtyard/	scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % cat scroll
+
+# There is writing upon the wall.
+#
+# It is written in the common language of the land.
+#
+# It appears to be inscribed in blood:
+#
+#      T U R N    B A C K
+#
+# Speaking of turning back:
+#
+# You can re-use previous commands by pressing the
+# UP and DOWN arrow to scroll through your history.
+# Try it!
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % ls -aF
+./		altar*		graveyard/
+../		courtyard/	scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % echo $HP
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % echo $I
+amulet,coins,
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % cd courtyard
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 courtyard % ls -aF
+./		aviary/		rags*
+../		fountain*	scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 courtyard % cat scroll
+
+There is a great fountain in the center of this courtyard.
+The waters are bright and clear in the magickal light
+emanating from your eyes.
+
+There were once plants growing here, but they are all
+dead and gnarled now.
+
+If you stand still here, you can hear the soft rippling
+of water, and even the occasional splash.
+
+Perhaps there are fish that yet live in the fountain?
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 courtyard % cd aviary
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % ls -aF
+./		crystal*	penguin*
+../		hall/		scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % cat scroll
+
+You enter a room that has been magickally frost-bitten.
+
+Snow and frost covers the ground, an icy pond leading perhaps
+to an underground lake or to the outside, is in the far corner.
+
+A few small black and white birds waddle around the room,
+taking no notice of you.
+
+Tip:
+You can make your shell autocomplete the names of files and
+directories by pressing the Tab key after typing the first
+few letters.
+
+When you move to the next room, try typing
+
+cd h
+
+and then press TAB.
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % ./crystal
+A white crystal, forged by the Queen of Winter, on the
+frosty ground.
+
+You can prefix this item to your inventory:
+
+I=crystal,$I
+
+Remember, you can check your inventory:
+
+echo $I
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % I=crystal,$I
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % ls -aF
+./		crystal*	penguin*
+../		hall/		scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % cd hall
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 hall % ls -aF
+./		../		library/	monster*
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 hall % cd library
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % ls -aF
+./	../	scroll	tome*
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % cat scroll
+#
+# You are in a small library.  There are
+# shelves on all sides of the room,
+# containing many books and knicknacks.
+# Before you, there is a small table
+# with a very large book open on it.
+#
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % ls -aF
+./	../	scroll	tome*
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % ./tome
+
+You see a large tome on the table, open
+to a page in the middle of the book.
+
+Do you read it? y/n  y
+
+The tome appears to be a book of spells.  Here is the
+first spell:
+
+
+View the world in color!
+
+If you have a modern, color terminal, you can view the
+output of the ls command in color!  This will still be a
+valid command if you don't have a color terminal, you just
+won't see colors.  Try this:
+
+alias ls='ls -F --color=auto'
+
+Now when you run the "ls" command by itself, rooms
+(directories), scrolls (text files), and encounters
+(executable files) should each have different colors.
+Depending on the $LS_COLORS variable, many other files will
+have different colors too!
+
+You can read more about colors by consulting the
+"dircolors" manual.  To read more, type this spell:
+
+man dircolors
+
+In the manual, you can type 'q' (without quotes) to
+exit the manual page.
+
+Do you want to read another spell? y/n  y
+
+Map the entire dungeon!
+
+You can see the layout of the entire dungeon using the
+"tree" command.  You may need to install it as a separate
+package, consult your operating system package manager for
+details on how to do this.  If you're reading this from the
+library, your relative current directory path should be:
+
+entrance/chapel/courtyard/aviary/hall/library
+
+If you run the following command, from the library:
+
+tree -F ..
+
+You should see this:
+
+..
+├── library/
+│   ├── scroll
+│   └── tome*
+└── monster*
+
+The "tree" command takes many of the same options as the
+"ls" command, including colors and viewing hidden files.  Go
+back to the entrance and try it out!
+
+Do you want to read another spell? y/n  n
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % cd ~/bashcrawl/entrance
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % tree -aF
+zsh: command not found: tree
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % brew install tree
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Auto-updated Homebrew!
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+bashka: Static verification of installation bash scripts
+fastplong: Ultra-fast preprocessing and quality control for long-read sequencing data
+ketch: Web search and scraping for agents
+==> New Casks
+agentiloop-agent: Autonomous agent
+bettermacwidgets: Live-animated widgets that sit on the desktop
+hoptodesk: Remote desktop and remote support tool with end-to-end encryption
+kaku: Terminal optimised for AI coding
+opendisk: Disk space analyser
+saega: Dictation app for Swedish and Norwegian
+sidex: Code editor based on VS Code and Tauri
+snapline: Screenshot, screen recording and GIF tool
+telari: Markdown reader built for typography
+
+You have 3 outdated formulae installed.
+
+==> Downloading bottle manifests
+✔︎ Bottle Manifest tree (2.3.2)                      Downloaded    9.8KB/  9.8KB
+==> Would install 1 formula:
+tree 2.3.2
+==> Fetching downloads for: tree
+✔︎ Bottle tree (2.3.2)                               Downloaded   66.3KB/ 66.3KB
+==> Pouring tree--2.3.2.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/tree/2.3.2: 9 files, 195.2KB
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % tree -aF
+./
+├── .functions
+├── .rift/
+│   ├── arena/
+│   │   ├── pit/
+│   │   │   ├── drum
+│   │   │   ├── drummer*
+│   │   │   ├── nyarlathotep*
+│   │   │   ├── scroll
+│   │   │   └── wizard-light*
+│   │   └── scroll
+│   ├── box*
+│   ├── scroll
+│   └── spire/
+│       ├── mezzanine/
+│       │   ├── .elevator/
+│       │   │   ├── .direction
+│       │   │   ├── .satellite/
+│       │   │   │   ├── alpha
+│       │   │   │   ├── beta
+│       │   │   │   ├── button*
+│       │   │   │   ├── delta
+│       │   │   │   ├── gamma
+│       │   │   │   ├── notebook
+│       │   │   │   └── sha256sums
+│       │   │   └── display*
+│       │   ├── button*
+│       │   └── window
+│       └── scroll
+├── cellar/
+│   ├── armoury/
+│   │   ├── chamber/
+│   │   │   ├── corpse.UmV*
+│   │   │   ├── scroll
+│   │   │   ├── spell*
+│   │   │   ├── statue*
+│   │   │   └── treasure*
+│   │   ├── potion*
+│   │   ├── scroll
+│   │   └── treasure*
+│   ├── scroll
+│   └── treasure*
+├── chapel/
+│   ├── altar*
+│   ├── courtyard/
+│   │   ├── aviary/
+│   │   │   ├── crystal*
+│   │   │   ├── hall/
+│   │   │   │   ├── library/
+│   │   │   │   │   ├── scroll
+│   │   │   │   │   └── tome*
+│   │   │   │   └── monster*
+│   │   │   ├── penguin*
+│   │   │   └── scroll
+│   │   ├── fountain*
+│   │   ├── rags*
+│   │   └── scroll
+│   ├── graveyard/
+│   │   ├── .mausoleum/
+│   │   │   ├── loot*
+│   │   │   ├── room
+│   │   │   ├── scroll
+│   │   │   └── spell
+│   │   ├── columbarium/
+│   │   │   ├── niches
+│   │   │   ├── open*
+│   │   │   └── scroll
+│   │   ├── lower-quadrant/
+│   │   │   ├── gravestones
+│   │   │   └── scroll
+│   │   ├── padlock*
+│   │   ├── royal-tombs/
+│   │   │   ├── royals
+│   │   │   ├── scroll
+│   │   │   ├── sign
+│   │   │   └── statues*
+│   │   └── scroll
+│   └── scroll
+├── scrap
+├── scroll
+└── vault/
+    ├── glass*
+    ├── scroll
+    └── stronghold/
+        ├── goblet*
+        ├── nursery/
+        │   ├── lab/
+        │   │   ├── ghost*
+        │   │   └── scroll
+        │   ├── scroll
+        │   └── spell*
+        ├── orb1
+        └── scroll
+
+25 directories, 68 files
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % cd vault 
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 vault % cat scroll
+
+# You have entered an asymmetric room with shards of glass
+# arranged along the floor in haphazard patterns.
+#
+# As you move past them, they each appear to turn slightly,
+# as if watching you go.
+#
+# On the wall is a picture of two goblets:
+# one glows brightly,
+# the other shines darkly
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 vault % cd stronghold
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % cat scroll
+
+# There is a fine gold goblet at the center of a
+# runic triangle on the floor.
+# You try to take the goblet, but your hand
+# passes through it as if it were illusory.
+#
+# You notice a glowing orb, labeled orb1, in one
+# corner of the triangle. The other points of the
+# triangle are labeled orb2 and orb3, but the orbs
+# have long since been stolen by tomb raiders.
+#
+# Perhaps adding more orbs would free the goblet's
+# material form.
+#
+# You remember a spell your magick teacher,
+# Caitlyn the Green, taught you long ago:
+# a spell to copy and name objects...
+#
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % cp orb1
+usage: cp [-R [-H | -L | -P]] [-fi | -n] [-aclpSsvXx] source_file target_file
+       cp [-R [-H | -L | -P]] [-fi | -n] [-aclpSsvXx] source_file ... target_directory
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % cp orb1 orb2
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % cp orb1 orb3
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % ls -aF
+./		goblet*		orb1		orb3
+../		nursery/	orb2		scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % cat scroll
+
+# There is a fine gold goblet at the center of a
+# runic triangle on the floor.
+# You try to take the goblet, but your hand
+# passes through it as if it were illusory.
+#
+# You notice a glowing orb, labeled orb1, in one
+# corner of the triangle. The other points of the
+# triangle are labeled orb2 and orb3, but the orbs
+# have long since been stolen by tomb raiders.
+#
+# Perhaps adding more orbs would free the goblet's
+# material form.
+#
+# You remember a spell your magick teacher,
+# Caitlyn the Green, taught you long ago:
+# a spell to copy and name objects...
+#
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % ./goblet
+You have freed the goblet's material form.  Add 'goblet' to
+your inventory.
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % export I=goblet,$I
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % echo $I
+goblet,crystal,amulet,coins,
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % cd nursery 
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 nursery % cat scroll
+
+# Once a thriving nursery filled with vibrant plants,
+# this is now the Nursery of the Still Dead (it says so,
+# in writing on the wall).
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 nursery % cd ~/bashcrawl/entrance
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % cd .rift
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % cd portal
+cd: no such file or directory: portal
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % ls -aF
+./	../	arena/	box*	scroll	spire/
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % cd arena
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 arena % ls -aF
+./	../	pit/	scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 arena % cd pit
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % ls -aF
+./		drum		nyarlathotep*	wizard-light*
+../		drummer*	scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % cat scroll
+
+# You have entered the chamber of
+# Nyarlathotep, the crawling chaos.
+#
+# Nyarlathotep, older than the old
+# gods themselves, has been waiting for you.
+
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % exit
+
+Saving session...
+...saving history...truncating history files...
+...completed.
+Deleting expired sessions...none found.
+
+Script done, output file is /Users/jhofe1/dungeon_transcript.txt
+-fa26-project-1/dungeon_transcript.txt                                                                                       cp ~/dungeon_transcript.txt ~/ds210-fa26-project-1/dungeon_transcript.txtript.txt ~/ds210-fa26-project-1/dungeon_transcript.txt       open -a TextEdit ~/ds210-fa26-project-1/dungeon_transcript.txtTextEdit ~/ds210-fa26-project-1/dungeon_transcript.txt
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % code ~/ds210-fa26-project-1
+(base) jhofe1@Jonahs-MacBook-Air-2 chamber % cd ~/ds210-fa26-project-1
+cp1
+    Updating crates.io index
+  Downloaded foreign-types-shared v0.3.1
+  Downloaded weezl v0.1.12
+  Downloaded miniz_oxide v0.8.9
+  Downloaded strsim v0.11.1
+  Downloaded anstyle-query v1.1.5
+  Downloaded core-graphics-types v0.1.3
+  Downloaded color_quant v1.1.0
+  Downloaded float-ord v0.3.2
+  Downloaded colorchoice v1.0.5
+  Downloaded anstream v1.0.0
+  Downloaded anstyle v1.0.14
+  Downloaded dirs v6.0.0
+  Downloaded anstyle-parse v1.0.0
+  Downloaded byteorder v1.5.0
+  Downloaded adler2 v2.0.1
+  Downloaded dirs-sys v0.5.0
+  Downloaded is_terminal_polyfill v1.70.2
+  Downloaded cfg-if v1.0.4
+  Downloaded foreign-types v0.5.0
+  Downloaded foreign-types-macros v0.2.4
+  Downloaded same-file v1.0.6
+  Downloaded plotters-backend v0.3.7
+  Downloaded heck v0.5.0
+  Downloaded clap_lex v1.1.0
+  Downloaded rustc_version v0.4.1
+  Downloaded plotters-bitmap v0.3.7
+  Downloaded lazy_static v1.5.0
+  Downloaded pathfinder_geometry v0.5.1
+  Downloaded utf8parse v0.2.2
+  Downloaded plotters-svg v0.3.7
+  Downloaded bitflags v2.13.2
+  Downloaded flate2 v1.1.10
+  Downloaded core-foundation v0.9.4
+  Downloaded rand_core v0.10.1
+  Downloaded fdeflate v0.3.7
+  Downloaded option-ext v0.2.0
+  Downloaded autocfg v1.5.1
+  Downloaded simd-adler32 v0.3.10
+  Downloaded walkdir v2.5.0
+  Downloaded quote v1.0.47
+  Downloaded bitflags v1.3.2
+  Downloaded core-text v20.1.0
+  Downloaded chacha20 v0.10.2
+  Downloaded clap_derive v4.6.4
+  Downloaded core-graphics v0.23.2
+  Downloaded crc32fast v1.5.1
+  Downloaded pathfinder_simd v0.5.6
+  Downloaded core-foundation-sys v0.8.7
+  Downloaded iana-time-zone v0.1.65
+  Downloaded semver v1.0.28
+  Downloaded bytemuck v1.25.2
+  Downloaded getrandom v0.4.3
+  Downloaded unicode-ident v1.0.24
+  Downloaded clap v4.6.6
+  Downloaded font-kit v0.14.3
+  Downloaded miniz_oxide v0.9.1
+  Downloaded proc-macro2 v1.0.107
+  Downloaded num-traits v0.2.19
+  Downloaded log v0.4.34
+  Downloaded memchr v2.8.3
+  Downloaded png v0.17.16
+  Downloaded rand v0.10.2
+  Downloaded ttf-parser v0.20.0
+  Downloaded plotters v0.3.7
+  Downloaded clap_builder v4.6.6
+  Downloaded aho-corasick v1.1.5
+  Downloaded regex v1.13.1
+  Downloaded chrono v0.4.45
+  Downloaded zlib-rs v0.6.7
+  Downloaded syn v3.0.5
+  Downloaded regex-syntax v0.8.11
+  Downloaded gif v0.12.0
+  Downloaded regex-automata v0.4.18
+  Downloaded jpeg-decoder v0.3.2
+  Downloaded libc v0.2.189
+  Downloaded image v0.24.9
+  Downloaded 76 crates (15.3MiB) in 1.05s (largest was `image` at 8.8MiB)
+   Compiling proc-macro2 v1.0.107
+   Compiling libc v0.2.189
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.24
+   Compiling cfg-if v1.0.4
+   Compiling bitflags v1.3.2
+   Compiling core-foundation-sys v0.8.7
+   Compiling simd-adler32 v0.3.10
+   Compiling semver v1.0.28
+   Compiling adler2 v2.0.1
+   Compiling crc32fast v1.5.1
+   Compiling autocfg v1.5.1
+   Compiling miniz_oxide v0.9.1
+   Compiling foreign-types-shared v0.3.1
+   Compiling fdeflate v0.3.7
+   Compiling rustc_version v0.4.1
+   Compiling num-traits v0.2.19
+   Compiling pathfinder_simd v0.5.6
+   Compiling miniz_oxide v0.8.9
+   Compiling option-ext v0.2.0
+   Compiling byteorder v1.5.0
+   Compiling color_quant v1.1.0
+   Compiling utf8parse v0.2.2
+   Compiling anstyle-parse v1.0.0
+   Compiling anstyle-query v1.1.5
+   Compiling plotters-backend v0.3.7
+   Compiling colorchoice v1.0.5
+   Compiling same-file v1.0.6
+   Compiling flate2 v1.1.10
+   Compiling anstyle v1.0.14
+   Compiling font-kit v0.14.3
+   Compiling jpeg-decoder v0.3.2
+   Compiling log v0.4.34
+   Compiling weezl v0.1.12
+   Compiling png v0.17.16
+   Compiling memchr v2.8.3
+   Compiling syn v3.0.5
+   Compiling getrandom v0.4.3
+   Compiling bytemuck v1.25.2
+   Compiling core-foundation v0.9.4
+   Compiling dirs-sys v0.5.0
+   Compiling rand_core v0.10.1
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling dirs v6.0.0
+   Compiling anstream v1.0.0
+   Compiling aho-corasick v1.1.5
+   Compiling core-graphics-types v0.1.3
+   Compiling pathfinder_geometry v0.5.1
+   Compiling gif v0.12.0
+   Compiling image v0.24.9
+   Compiling walkdir v2.5.0
+   Compiling iana-time-zone v0.1.65
+   Compiling strsim v0.11.1
+   Compiling clap_lex v1.1.0
+   Compiling regex-syntax v0.8.11
+   Compiling bitflags v2.13.2
+   Compiling heck v0.5.0
+   Compiling float-ord v0.3.2
+   Compiling lazy_static v1.5.0
+   Compiling clap_builder v4.6.6
+   Compiling chrono v0.4.45
+   Compiling chacha20 v0.10.2
+   Compiling plotters-svg v0.3.7
+   Compiling ttf-parser v0.20.0
+   Compiling rand v0.10.2
+   Compiling plotters-bitmap v0.3.7
+   Compiling regex-automata v0.4.18
+   Compiling foreign-types-macros v0.2.4
+   Compiling clap_derive v4.6.4
+   Compiling foreign-types v0.5.0
+   Compiling core-graphics v0.23.2
+   Compiling core-text v20.1.0
+   Compiling regex v1.13.1
+   Compiling clap v4.6.6
+   Compiling plotters v0.3.7
+   Compiling project_1_guessing_game v0.1.0 (/Users/jhofe1/ds210-fa26-project-1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.18s
+     Running unittests src/game.rs (target/debug/deps/game-55dcd3da1ddccca4)
+
+running 9 tests
+test tests::cp1::final_boss ... ok
+test tests::cp1::aviary_animal ... ok
+test tests::cp1::stronghold_treasure ... ok
+test tests::cp1::nursery_name ... ok
+test tests::cp1::teacher ... ok
+test tests::cp1::cd_count_at_least_5 ... ok
+test tests::cp1::cat_count_at_least_5 ... ok
+test tests::cp1::ls_count_at_least_5 ... FAILED
+test tests::cp1::ln_at_least_1 ... FAILED
+
+failures:
+
+---- tests::cp1::ls_count_at_least_5 stdout ----
+
+thread 'tests::cp1::ls_count_at_least_5' (1722150) panicked at src/tests.rs:80:9:
+dungeon_transcript.txt shows `ls` typed 1 time(s), and we are looking for at least 5. Check that your whole session is pasted in, and if it is, go back into the dungeon and use `ls` some more.
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- tests::cp1::ln_at_least_1 stdout ----
+
+thread 'tests::cp1::ln_at_least_1' (1722149) panicked at src/tests.rs:80:9:
+dungeon_transcript.txt shows `ln` typed 0 time(s), and we are looking for at least 1. Check that your whole session is pasted in, and if it is, go back into the dungeon and use `ln` some more.
+
+
+failures:
+    tests::cp1::ln_at_least_1
+    tests::cp1::ls_count_at_least_5
+
+test result: FAILED. 7 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `--bin game`
+-project-1/dungeon_transcript.txt
+Script started, output file is /Users/jhofe1/ds210-fa26-project-1/dungeon_transcript.txt
+Restored session: Thu Sep 17 15:53:58 EDT 2026
+trance
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls
+cellar	chapel	scrap	scroll	vault
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls -a
+.		.functions	cellar		scrap		vault
+..		.rift		chapel		scroll
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls -F
+cellar/	chapel/	scrap	scroll	vault/
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % cd cellar
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % ls
+armoury		scroll		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % alias ls ='ls -F'
+zsh: ls -F not found
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % ls -F
+armoury/	scroll		treasure*
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % cd armoury
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % ls
+chamber		potion		scroll		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % ls -F
+chamber/	potion*		scroll		treasure*
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % ln
+usage: ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file [target_file]
+       ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file ... target_dir
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % cd chamber
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % ln
+usage: ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file [target_file]
+       ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file ... target_dir
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % ls 
+corpse.UmV	scroll		spell		statue		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % ls -F
+corpse.UmV*	scroll		spell*		statue*		treasure*
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % tree
+.
+├── corpse.UmV
+├── scroll
+├── spell
+├── statue
+└── treasure
+
+1 directory, 5 files
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % cd entrance
+cd: no such file or directory: entrance
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % cd ~/bashcrawl/entrance
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls
+cellar	chapel	scrap	scroll	vault
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls -F
+cellar/	chapel/	scrap	scroll	vault/
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls
+cellar	chapel	scrap	scroll	vault
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ln
+usage: ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file [target_file]
+       ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file ... target_dir
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ln -s ./.rift portal3
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls
+cellar	chapel	portal3	scrap	scroll	vault
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % exit
+
+Saving session...
+...saving history...truncating history files...
+...completed.
+
+Script done, output file is /Users/jhofe1/ds210-fa26-project-1/dungeon_transcript.txt
+t-1
+cp1
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.20s
+     Running unittests src/game.rs (target/debug/deps/game-55dcd3da1ddccca4)
+
+running 9 tests
+test tests::cp1::nursery_name ... ok
+test tests::cp1::stronghold_treasure ... ok
+test tests::cp1::aviary_animal ... ok
+test tests::cp1::final_boss ... ok
+test tests::cp1::teacher ... ok
+test tests::cp1::cd_count_at_least_5 ... ok
+test tests::cp1::cat_count_at_least_5 ... ok
+test tests::cp1::ln_at_least_1 ... ok
+test tests::cp1::ls_count_at_least_5 ... FAILED
+
+failures:
+
+---- tests::cp1::ls_count_at_least_5 stdout ----
+
+thread 'tests::cp1::ls_count_at_least_5' (1727935) panicked at src/tests.rs:80:9:
+dungeon_transcript.txt shows `ls` typed 1 time(s), and we are looking for at least 5. Check that your whole session is pasted in, and if it is, go back into the dungeon and use `ls` some more.
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    tests::cp1::ls_count_at_least_5
+
+test result: FAILED. 8 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+error: test failed, to rerun pass `--bin game`                                                                                       script -a ~/ds210-fa26-project-1/dungeon_transcript.txt1 % script -a ~/ds210-fa26-project-1/dungeon_transcript.txt
+Script started, output file is /Users/jhofe1/ds210-fa26-project-1/dungeon_transcript.txt
+Restored session: Thu Sep 17 16:05:53 EDT 2026
+trance
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls
+cellar	chapel	portal3	scrap	scroll	vault
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % ls -a
+.		.functions	cellar		portal3		scroll
+..		.rift		chapel		scrap		vault
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % cd cellar
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % ls
+armoury		scroll		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % cd armoury
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % ls
+chamber		potion		scroll		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % cd .. 
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % ls
+armoury		scroll		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % cd armoury
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % ls
+chamber		potion		scroll		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % ls -aF
+./		chamber/	scroll
+../		potion*		treasure*
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % cd chamber
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % ls
+corpse.UmV	scroll		spell		statue		treasure
+(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % exit
+
+Saving session...
+...saving history...truncating history files...
+...completed.
+
+Script done, output file is /Users/jhofe1/ds210-fa26-project-1/dungeon_transcript.txt
+t-1
+cp1
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.19s
+     Running unittests src/game.rs (target/debug/deps/game-55dcd3da1ddccca4)
+
+running 9 tests
+test tests::cp1::aviary_animal ... ok
+test tests::cp1::nursery_name ... ok
+test tests::cp1::final_boss ... ok
+test tests::cp1::stronghold_treasure ... ok
+test tests::cp1::teacher ... ok
+test tests::cp1::cd_count_at_least_5 ... ok
+test tests::cp1::cat_count_at_least_5 ... ok
+test tests::cp1::ln_at_least_1 ... ok
+test tests::cp1::ls_count_at_least_5 ... FAILED
+
+failures:
+
+---- tests::cp1::ls_count_at_least_5 stdout ----
+
+thread 'tests::cp1::ls_count_at_least_5' (1730795) panicked at src/tests.rs:80:9:
+dungeon_transcript.txt shows `ls` typed 1 time(s), and we are looking for at least 5. Check that your whole session is pasted in, and if it is, go back into the dungeon and use `ls` some more.
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    tests::cp1::ls_count_at_least_5
+
+test result: FAILED. 8 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+error: test failed, to rerun pass `--bin game`                                                                                       grep -c '% ls' ~/ds210-fa26-project-1/dungeon_transcript.txtrep -c '% ls' ~/ds210-fa26-project-1/dungeon_transcript.txt
+0
+ect-1/dungeon_transcript.txt
+(base) jhofe1@Jonahs-MacBook-Air-2 ds210-fa26-project-1 % 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Hmm, that didn't work.
+# Remember, when files end in a *
+# it means they are applications.
+# Try this:
+#
+# ./treasure
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccat ./treaur         c  ../treasure[?2004l
+
+
+You have found a stash of **coins**!  They are old and worn
+with age,  but they still gleam in the magickal light
+emanating from your eyes.
+
+Prefix this item to your inventory:
+
+export I=coins,$I
+
+Remember, you can check your inventory:
+
+echo $I
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004heexport I- =coins, $I[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004heecho $I[?2004l
+
+coins,
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccat scroll[?2004l
+
+
+# You seem to have reached the end of this hall.
+#
+# Turn back and try another path.
+#
+# Remember, to back track one directory, you type:
+#
+# cd ..
+#
+# If you are drawing a map of your progress,
+# you can always get the name of your working
+# directory with this command:
+#
+# pwd
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccat statue[?2004l
+
+#!/usr/bin/env bash
+#
+# If you are reading this, you have wandered out of bounds
+# and are reading the code that drives the game.
+#
+#                    Congratulations!
+#
+# Learning Linux is all about curiosity, so read this code and see
+# if you can figure out what it does.
+#
+# When you're ready to continue playing the game, though, stick to
+# the scrolls. If you're stuck, go to Gitlab and create an issue.
+# We're happy to provide hints.
+#
+
+#import global functions from toplevel directory
+FUNCTIONS=$(pwd)
+FUNCTIONS=${FUNCTIONS%entrance*}entrance/.functions
+. $FUNCTIONS
+
+# this runs after the statue has been "destroyed"
+# and this file has been renamed to 'pieces'
+if [ "$0" = "./pieces" ]; then
+    cat << EOF
+You sift through the pieces of a shattered statue.
+
+You find nothing of interest in the statue's remains.
+
+EOF
+    exit 1
+fi
+
+# start the statue encounter
+cat << EOF
+A rugged statue stands in the corner of the room.
+
+EOF
+printf "Do you approach it? y/n  "
+
+read RESP
+
+if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
+    cat << EOF
+The statue springs to life, rumbling:
+
+WHO DARES INTRUDE UPON THE CHAMBER OF SPIRITS?
+
+It thrusts a fist at you, hitting you for 5 damage.
+
+EOF
+
+    # this does not change the user's HP,
+    # it only calculates it after damage
+    let "HP=HP-5"
+    if [ "$HP" -le 0 ]; then
+        cat << EOF
+You have been slain by the statue.
+
+GAME OVER!
+
+EOF
+        gameover
+        exit 1
+    fi
+
+    perl -pe 's/coins/diamonds/' -i ./treasure
+    printf "Do you have a sword? y/n  "
+    read RESP
+    if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
+       if grep  --quiet --only-matching 'sword' <<< $I; then
+           cat <<EOF
+You strike the statue and it breaks to pieces!
+
+However, you have taken damage.
+Deduct 5 from your HP variable:
+
+let "HP=HP-5"
+
+EOF
+           mv statue pieces
+       else
+           cat << EOF
+No you don't!  Run!
+You have taken damage from the animated statue.
+Deduct 5 from your HP variable:
+
+let "HP=HP-5"
+
+EOF
+           rm treasure
+           rm spell
+      fi
+    else
+        cat <<EOF
+Run!
+You have taken damage from the animated statue.
+Deduct 5 from your HP variable:
+
+let "HP=HP-5"
+
+EOF
+   fi
+else
+    cat << EOF
+You cautiously avoid the statue, recalling stories of living
+stone lying in wait, deep within haunted catacombs.
+
+EOF
+
+fi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Hmm, that didn't work.
+# Remember, when files end in a *
+# it means they are applications.
+# Try this:
+#
+# ./statue
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004h../statue[?2004l
+
+A rugged statue stands in the corner of the room.
+
+Do you approach it? y/n  y
+The statue springs to life, rumbling:
+
+WHO DARES INTRUDE UPON THE CHAMBER OF SPIRITS?
+
+It thrusts a fist at you, hitting you for 5 damage.
+
+You have been slain by the statue.
+
+GAME OVER!
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 entrance % [K[?2004heecho $I[?2004l
+
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 entrance % [K[?2004hccd cellar[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hccat scroll[?2004l
+
+
+# Illusions are strong here.
+# It is difficult to tell what is a doorway and what is an object.
+#
+# The magic spell you use to look can be augmented.
+#
+# From now on, cast your spell like this:
+#
+# ls -F
+#
+# Directories (the rooms of these catacombs) end with a / symbol.
+#
+# Encounters (programs) end with a * symbol.
+#
+# You can avoid having to type `ls -F` every time by running the
+# following:
+#
+# alias ls='ls -F'
+#
+# This is known as a shell or command alias.  With this alias,
+# typing simply ls by itself will run ls -F. Try it out!
+#
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004haalias ls = 'ls -F'[?2004l
+
+zsh: bad assignment
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hlls -a[?2004l
+
+.		..		armoury		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hlls =F[?2004l
+
+zsh: F not found
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hlls -F[?2004l
+
+armoury/	scroll		treasure*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 cellar % [K[?2004hccd armoury[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hlls -F[?2004l
+
+chamber/	potion*		scroll		treasure*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hccat treasure[?2004l
+
+#!/usr/bin/env bash
+#
+# If you are reading this, you have wandered out of bounds
+# and are reading the code that drives the game.
+#
+#                    Congratulations!
+#
+# Learning Linux is all about curiosity, so read this code and see
+# if you can figure out what it does.
+#
+# When you're ready to continue playing the game, though, stick to
+# the scrolls. If you're stuck, go to Gitlab and create an issue.
+# We're happy to provide hints.
+#
+
+ITEM=sword
+
+if ! grep --quiet "$ITEM" <<< "$I" ; then
+    cat << EOF
+You have found a gleaming silver **sword**!  You marvel at
+its craftsmanship, and you recall tales from your childhood
+of the great mystic king Rannismir who bore such a sword to
+protect the kingdom from the undead.
+
+Add this item to your inventory:
+
+export I=$ITEM,\$I
+
+Remember, you can check your inventory:
+
+echo \$I
+
+EOF
+    mv ../../.chapel ../../chapel 2>/dev/null
+    mv ../../.vault ../../vault 2>/dev/null
+    mv ../../.scrap ../../scrap 2>/dev/null
+else
+    echo "This treasure has already been taken."
+fi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Hmm, that didn't work!
+#
+# Maybe the scroll can provide a clue.
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hccat scroll[?2004l
+
+
+# You can interact with items in the room (they end with a *)
+# by running them as a command (a shell script).
+#
+# For example, to collect treasure:
+#
+# ./treasure
+#
+# The . (dot) means *don't move*, and the name of the 
+# script makes the code run.  This is known as a 
+# relative path, and the . means the current room
+# (directory).
+#
+# You may have left treasure in the previous room.
+# Go back to a previous directory with two dots,
+# which means *take a step back*.
+#
+# EXAMPLE:
+#
+# cd ..
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004h../potion[?2004l
+
+You have found a potion bottle of swirling
+green liquid. Do you want to drink it?  y/n
+
+y
+The taste of a rustic green plant fills your mouth.  It
+warms and strengthens you.
+
+Create a variable for your health points (HP).  You have
+15HP:
+
+export HP=15
+
+You can check your health at any time:
+
+echo $HP
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004heexport HP=15[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004heecho $HP[?2004l
+
+15
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004h../treasure[?2004l
+
+You have found a gleaming silver **sword**!  You marvel at
+its craftsmanship, and you recall tales from your childhood
+of the great mystic king Rannismir who bore such a sword to
+protect the kingdom from the undead.
+
+Add this item to your inventory:
+
+export I=sword,$I
+
+Remember, you can check your inventory:
+
+echo $I
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004heexport I=sword  , $I[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004heecho $I[?2004l
+
+sword,
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004heexport  I=sword,$I[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004heecho $I[?2004l
+
+sword,sword,
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hccat ~/ds210-fa26-project-1/src/dung 
+[Ke
+eo
+e 
+[K[A[79C[K[1B
+[K[A[79C         [?2004l[1B
+cat: /Users/jhofe1/ds210-fa26-project-: No such file or directory
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004hccat ~/ds210/ -fa26-project-1/src/dung 
+[Ke
+eom 
+e 
+[K[A[79C[K[1B
+[K[A[79Cd 
+[Ku
+ungeon.rs[?2004l
+
+cat: /Users/jhofe1/ds210-fa26-project-1/src/dundungeon.rs: No such file or directory
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004h[7m/Users/jhofe1/ds210-fa26-project-1/[7ms[7mrc/dundungeon.rs[27m[K[A[28C[27m/[27mU[27ms[27me[27mr[27ms[27m/[27mj[27mh[27mo[27mf[27me[27m1[27m/[27md[27ms[27m2[27m1[27m0[27m-[27mf[27ma[27m2[27m6[27m-[27mp[27mr[27mo[27mj[27me[27mc[27mt[27m-[27m1[27m/s[27mr[27mc[27m/[27md[27mu[27mn[27md[27mu[27mn[27mg[27me[27mo[27mn[27m.[27mr[K         gwoj   eon.rs[?2004l
+
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 1: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 2: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 3: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 4: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 5: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 6: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 7: //!: No such file or directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 10: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 11: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 11: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 13: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 14: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 14: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 16: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 17: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 17: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 19: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 20: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 20: str: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 22: ///: is a directory
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 23: pub: command not found
+/Users/jhofe1/ds210-fa26-project-1/src/dungeon.rs: line 23: str: command not found
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004h[7mcat /Users/jhofe1/ds210-fa26-projec[7mt[7m-1/src/dungeon.rs[27m[K[A[27C[27mc[27ma[27mt[27m [27m/[27mU[27ms[27me[27mr[27ms[27m/[27mj[27mh[27mo[27mf[27me[27m1[27m/[27md[27ms[27m2[27m1[27m0[27m-[27mf[27ma[27m2[27m6[27m-[27mp[27mr[27mo[27mj[27me[27mct[27m-[27m1[27m/[27ms[27mr[27mc[27m/[27md[27mu[27mn[27mg[27me[27mo[27mn[27m.[27mr[27ms[?2004l
+
+//! What you found in the dungeon.
+//!
+//! Fill in each constant with the answer you found while playing bashcrawl.
+//! Do not rename them and do not change their types: the tests look them up by
+//! name.
+//!
+//! Capitalization and extra spaces do not matter, but spelling does.
+#![allow(dead_code)]
+
+/// The magick teacher who taught you to read runes. Include the epithet.
+pub const TEACHER: &str = "";
+
+/// The kind of animal waddling around the aviary. One word, singular.
+pub const AVIARY_ANIMAL: &str = "";
+
+/// The name the writing on the wall gives the nursery. Five words.
+pub const NURSERY_NAME: &str = "";
+
+/// The object in the stronghold whose material form you have to free. One word.
+pub const STRONGHOLD_TREASURE: &str = "";
+
+/// The name of the thing waiting in the pit. One word.
+pub const FINAL_BOSS: &str = "";
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 armoury % [K[?2004heexit[?2004l
+
+
+Saving session...
+...copying shared history...
+...saving history...truncating history files...
+...completed.
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004h sscript -a ~/dug ngeon_transcript.txt[?2004l
+
+Script started, output file is /Users/jhofe1/dungeon_transcript.txt
+Restored session: Thu Sep 17 14:28:37 EDT 2026
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hccd ~. /a bashcrawl/entrance[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004haalias ls= "ls -F"[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlla -a[?2004l
+
+zsh: command not found: la
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls -a[?2004l
+
+zsh: command not found: -a
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004huunalias ls [?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls -a[?2004l
+
+.		.functions	cellar		scrap		vault
+..		.rift		chapel		scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004h[7malias ls='ls -F'[27m[16D[27ma[27ml[27mi[27ma[27ms[27m [27ml[27ms[27m=[27m'[27ml[27ms[27m [27m-[27mF[27m'[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd cellar[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004h../treasure[?2004l
+
+You have found an emerald **amulet**!
+
+To collect treasure, you must have a variable to hold your inventory.
+
+Create a variable and add your treasure to it like this:
+
+export I=amulet,$I
+
+You can always check your wealth with this command:
+
+echo $I
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004h[7mexport I=amulet,$I[27m[18D[27me[27mx[27mp[27mo[27mr[27mt[27m [27mI[27m=[27ma[27mm[27mu[27ml[27me[27mt[27m,[27m$[27mI[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004heecho $I[?2004l
+
+amulet,coins,
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hccd ..[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls -a[?2004l
+
+./		.functions	cellar/		scrap		vault/
+../		.rift/		chapel/		scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccat scrap[?2004l
+
+
+# Descend, bold traveller, into the dungeons of POSIX
+# which the shadow of Scartaris touches,
+# and you will learn the magickal incantations
+# of the Wildebeest.
+#
+# I have done this, in the place of the singing flame:
+#
+# ln -s ../../../../.rift portal
+#
+# [signed] Arnnisen the Gray
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd chapel[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % [K[?2004hlls -aF[?2004l
+
+./		altar*		graveyard/
+../		courtyard/	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % [K[?2004hccat scroll[?2004l
+
+
+# There is writing upon the wall.
+#
+# It is written in the common language of the land.
+#
+# It appears to be inscribed in blood:
+#
+#      T U R N    B A C K
+#
+# Speaking of turning back:
+#
+# You can re-use previous commands by pressing the
+# UP and DOWN arrow to scroll through your history.
+# Try it!
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % [K[?2004hlls -aF[?2004l
+
+./		altar*		graveyard/
+../		courtyard/	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % [K[?2004heecho $HP[?2004l
+
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % [K[?2004heecho $I[?2004l
+
+amulet,coins,
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chapel % [K[?2004hccd courtyard[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 courtyard % [K[?2004hlls -aF[?2004l
+
+./		aviary/		rags*
+../		fountain*	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 courtyard % [K[?2004hccat scroll[?2004l
+
+
+There is a great fountain in the center of this courtyard.
+The waters are bright and clear in the magickal light
+emanating from your eyes.
+
+There were once plants growing here, but they are all
+dead and gnarled now.
+
+If you stand still here, you can hear the soft rippling
+of water, and even the occasional splash.
+
+Perhaps there are fish that yet live in the fountain?
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 courtyard % [K[?2004hccd aviary[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % [K[?2004hlls -A aF[?2004l
+
+./		crystal*	penguin*
+../		hall/		scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % [K[?2004hccat scroll[?2004l
+
+
+You enter a room that has been magickally frost-bitten.
+
+Snow and frost covers the ground, an icy pond leading perhaps
+to an underground lake or to the outside, is in the far corner.
+
+A few small black and white birds waddle around the room,
+taking no notice of you.
+
+Tip:
+You can make your shell autocomplete the names of files and
+directories by pressing the Tab key after typing the first
+few letters.
+
+When you move to the next room, try typing
+
+cd h
+
+and then press TAB.
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % [K[?2004h, ../crystal[?2004l
+
+A white crystal, forged by the Queen of Winter, on the
+frosty ground.
+
+You can prefix this item to your inventory:
+
+I=crystal,$I
+
+Remember, you can check your inventory:
+
+echo $I
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % [K[?2004h[7mI=crystal,$I[27m[12D[27mI[27m=[27mc[27mr[27my[27ms[27mt[27ma[27ml[27m,[27m$[27mI[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % [K[?2004hlls -aF[?2004l
+
+./		crystal*	penguin*
+../		hall/		scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 aviary % [K[?2004hccd hall[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary/hall
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 hall % [K[?2004hlls -aF[?2004l
+
+./		../		library/	monster*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary/hall
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 hall % [K[?2004hccd library[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary/hall/library
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % [K[?2004hlls -aF[?2004l
+
+./	../	scroll	tome*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary/hall/library
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % [K[?2004hccat scroll[?2004l
+
+#
+# You are in a small library.  There are
+# shelves on all sides of the room,
+# containing many books and knicknacks.
+# Before you, there is a small table
+# with a very large book open on it.
+#
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary/hall/library
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % [K[?2004hlls -aF[?2004l
+
+./	../	scroll	tome*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary/hall/library
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % [K[?2004h../tome[?2004l
+
+
+You see a large tome on the table, open
+to a page in the middle of the book.
+
+Do you read it? y/n  y
+
+The tome appears to be a book of spells.  Here is the
+first spell:
+
+
+View the world in color!
+
+If you have a modern, color terminal, you can view the
+output of the ls command in color!  This will still be a
+valid command if you don't have a color terminal, you just
+won't see colors.  Try this:
+
+alias ls='ls -F --color=auto'
+
+Now when you run the "ls" command by itself, rooms
+(directories), scrolls (text files), and encounters
+(executable files) should each have different colors.
+Depending on the $LS_COLORS variable, many other files will
+have different colors too!
+
+You can read more about colors by consulting the
+"dircolors" manual.  To read more, type this spell:
+
+man dircolors
+
+In the manual, you can type 'q' (without quotes) to
+exit the manual page.
+
+Do you want to read another spell? y/n  y
+
+Map the entire dungeon!
+
+You can see the layout of the entire dungeon using the
+"tree" command.  You may need to install it as a separate
+package, consult your operating system package manager for
+details on how to do this.  If you're reading this from the
+library, your relative current directory path should be:
+
+entrance/chapel/courtyard/aviary/hall/library
+
+If you run the following command, from the library:
+
+tree -F ..
+
+You should see this:
+
+..
+├── library/
+│   ├── scroll
+│   └── tome*
+└── monster*
+
+The "tree" command takes many of the same options as the
+"ls" command, including colors and viewing hidden files.  Go
+back to the entrance and try it out!
+
+Do you want to read another spell? y/n  n
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/chapel/courtyard/aviary/hall/library
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 library % [K[?2004hccd ~/bashcrawl/entrance[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004httree -aF[?2004l
+
+zsh: command not found: tree
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hbbrew install tree[?2004l
+
+[34m==>[0m [1mAuto-updating Homebrew...[0m
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+[34m==>[0m [1mAuto-updated Homebrew![0m
+Updated 2 taps (homebrew/core and homebrew/cask).
+[34m==>[0m [1mNew Formulae[0m
+bashka: Static verification of installation bash scripts
+fastplong: Ultra-fast preprocessing and quality control for long-read sequencing data
+ketch: Web search and scraping for agents
+[34m==>[0m [1mNew Casks[0m
+agentiloop-agent: Autonomous agent
+bettermacwidgets: Live-animated widgets that sit on the desktop
+hoptodesk: Remote desktop and remote support tool with end-to-end encryption
+kaku: Terminal optimised for AI coding
+opendisk: Disk space analyser
+saega: Dictation app for Swedish and Norwegian
+sidex: Code editor based on VS Code and Tauri
+snapline: Screenshot, screen recording and GIF tool
+telari: Markdown reader built for typography
+
+You have [1m3[0m outdated formulae installed.
+
+[32m==>[0m [1mDownloading bottle manifests[0m
+[?25l[?2026h[34m⠋[0m Bottle Manifest tree (2.3.2)[K[0G[?2026l[?2026h[34m⠋[0m Bottle Manifest tree (2.3.2)[K[0G[?2026l[?2026h[32m✔︎[0m Bottle Manifest tree (2.3.2)                      Downloaded    9.8KB/  9.8KB
+[K[?2026l[?2026l[?25h[34m==>[0m [1mWould install 1 formula:[0m
+tree 2.3.2
+[32m==>[0m [1mFetching downloads for: [32mtree[39m[0m
+[?25l[?2026h[34m⠋[0m Bottle tree (2.3.2)[K[0G[?2026l[?2026h[34m⠙[0m Bottle tree (2.3.2)[K[0G[?2026l[?2026h[34m⠙[0m Bottle tree (2.3.2)[K[0G[?2026l[?2026h[34m⠚[0m Bottle tree (2.3.2)[K[0G[?2026l[?2026h[34m⠚[0m Bottle tree (2.3.2)[K[0G[?2026l[?2026h[34m⠞[0m Bottle tree (2.3.2) #########                     Downloading  20.5KB/ 66.3KB[K[0G[?2026l[?2026h[34m⠞[0m Bottle tree (2.3.2)                               Extracting   66.3KB/ 66.3KB[K[0G[?2026l[?2026h[32m✔︎[0m Bottle tree (2.3.2)                               Downloaded   66.3KB/ 66.3KB
+[K[?2026l[?2026l[?25h[34m==>[0m [1mPouring tree--2.3.2.arm64_sequoia.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/tree/2.3.2: 9 files, 195.2KB
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004httree -aF[?2004l
+
+./
+├── .functions
+├── .rift/
+│   ├── arena/
+│   │   ├── pit/
+│   │   │   ├── drum
+│   │   │   ├── drummer*
+│   │   │   ├── nyarlathotep*
+│   │   │   ├── scroll
+│   │   │   └── wizard-light*
+│   │   └── scroll
+│   ├── box*
+│   ├── scroll
+│   └── spire/
+│       ├── mezzanine/
+│       │   ├── .elevator/
+│       │   │   ├── .direction
+│       │   │   ├── .satellite/
+│       │   │   │   ├── alpha
+│       │   │   │   ├── beta
+│       │   │   │   ├── button*
+│       │   │   │   ├── delta
+│       │   │   │   ├── gamma
+│       │   │   │   ├── notebook
+│       │   │   │   └── sha256sums
+│       │   │   └── display*
+│       │   ├── button*
+│       │   └── window
+│       └── scroll
+├── cellar/
+│   ├── armoury/
+│   │   ├── chamber/
+│   │   │   ├── corpse.UmV*
+│   │   │   ├── scroll
+│   │   │   ├── spell*
+│   │   │   ├── statue*
+│   │   │   └── treasure*
+│   │   ├── potion*
+│   │   ├── scroll
+│   │   └── treasure*
+│   ├── scroll
+│   └── treasure*
+├── chapel/
+│   ├── altar*
+│   ├── courtyard/
+│   │   ├── aviary/
+│   │   │   ├── crystal*
+│   │   │   ├── hall/
+│   │   │   │   ├── library/
+│   │   │   │   │   ├── scroll
+│   │   │   │   │   └── tome*
+│   │   │   │   └── monster*
+│   │   │   ├── penguin*
+│   │   │   └── scroll
+│   │   ├── fountain*
+│   │   ├── rags*
+│   │   └── scroll
+│   ├── graveyard/
+│   │   ├── .mausoleum/
+│   │   │   ├── loot*
+│   │   │   ├── room
+│   │   │   ├── scroll
+│   │   │   └── spell
+│   │   ├── columbarium/
+│   │   │   ├── niches
+│   │   │   ├── open*
+│   │   │   └── scroll
+│   │   ├── lower-quadrant/
+│   │   │   ├── gravestones
+│   │   │   └── scroll
+│   │   ├── padlock*
+│   │   ├── royal-tombs/
+│   │   │   ├── royals
+│   │   │   ├── scroll
+│   │   │   ├── sign
+│   │   │   └── statues*
+│   │   └── scroll
+│   └── scroll
+├── scrap
+├── scroll
+└── vault/
+    ├── glass*
+    ├── scroll
+    └── stronghold/
+        ├── goblet*
+        ├── nursery/
+        │   ├── lab/
+        │   │   ├── ghost*
+        │   │   └── scroll
+        │   ├── scroll
+        │   └── spell*
+        ├── orb1
+        └── scroll
+
+25 directories, 68 files
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd valut    ult [?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 vault % [K[?2004hccat scroll[?2004l
+
+
+# You have entered an asymmetric room with shards of glass
+# arranged along the floor in haphazard patterns.
+#
+# As you move past them, they each appear to turn slightly,
+# as if watching you go.
+#
+# On the wall is a picture of two goblets:
+# one glows brightly,
+# the other shines darkly
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 vault % [K[?2004hccd stronghold[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004hccat scroll[?2004l
+
+
+# There is a fine gold goblet at the center of a
+# runic triangle on the floor.
+# You try to take the goblet, but your hand
+# passes through it as if it were illusory.
+#
+# You notice a glowing orb, labeled orb1, in one
+# corner of the triangle. The other points of the
+# triangle are labeled orb2 and orb3, but the orbs
+# have long since been stolen by tomb raiders.
+#
+# Perhaps adding more orbs would free the goblet's
+# material form.
+#
+# You remember a spell your magick teacher,
+# Caitlyn the Green, taught you long ago:
+# a spell to copy and name objects...
+#
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004hccp orb1[?2004l
+
+usage: cp [-R [-H | -L | -P]] [-fi | -n] [-aclpSsvXx] source_file target_file
+       cp [-R [-H | -L | -P]] [-fi | -n] [-aclpSsvXx] source_file ... target_directory
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004hccp orb1 orb2[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004hccp orb1 obr  rb 3[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004hlls -aF[?2004l
+
+./		goblet*		orb1		orb3
+../		nursery/	orb2		scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004hccat scroll[?2004l
+
+
+# There is a fine gold goblet at the center of a
+# runic triangle on the floor.
+# You try to take the goblet, but your hand
+# passes through it as if it were illusory.
+#
+# You notice a glowing orb, labeled orb1, in one
+# corner of the triangle. The other points of the
+# triangle are labeled orb2 and orb3, but the orbs
+# have long since been stolen by tomb raiders.
+#
+# Perhaps adding more orbs would free the goblet's
+# material form.
+#
+# You remember a spell your magick teacher,
+# Caitlyn the Green, taught you long ago:
+# a spell to copy and name objects...
+#
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004h../goblr et[?2004l
+
+You have freed the goblet's material form.  Add 'goblet' to
+your inventory.
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004heexport I=goblet,$I[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004heecho $I[?2004l
+
+goblet,crystal,amulet,coins,
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 stronghold % [K[?2004hccd nursery [?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold/nursery
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 nursery % [K[?2004hccat scroll[?2004l
+
+
+# Once a thriving nursery filled with vibrant plants,
+# this is now the Nursery of the Still Dead (it says so,
+# in writing on the wall).
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold/nursery
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 nursery % [K[?2004hccd ~/bashcrawl. /entrance[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd .rift[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % [K[?2004hccd portal[?2004l
+
+cd: no such file or directory: portal
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % [K[?2004hlls -aF[?2004l
+
+./	../	arena/	box*	scroll	spire/
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % [K[?2004hccd arena[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 arena % [K[?2004hlls -aF[?2004l
+
+./	../	pit/	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 arena % [K[?2004hccd pit[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena/pit
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % [K[?2004hlls -aF[?2004l
+
+./		drum		nyarlathotep*	wizard-light*
+../		drummer*	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena/pit
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % [K[?2004hccat scroll[?2004l
+
+
+# You have entered the chamber of
+# Nyarlathotep, the crawling chaos.
+#
+# Nyarlathotep, older than the old
+# gods themselves, has been waiting for you.
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena/pit
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % [K[?2004heexit[?2004l
+
+
+Saving session...
+...saving history...truncating history files...
+...completed.
+Deleting expired sessions...none found.
+
+Script done, output file is /Users/jhofe1/dungeon_transcript.txt
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://Jonahs-MacBook-Air-2.local/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@Jonahs-MacBook-Air-2 chamber % [K[?2004hccp ~/dungeon_transcript.txt ~/ds210 
+[K-
+-fa26-project-1/ing on the wall).
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/vault/stronghold/nursery
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 nursery % [K[?2004hccd ~/bashcrawl. /entrance[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd .rift[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % [K[?2004hccd portal[?2004l
+
+cd: no such file or directory: portal
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % [K[?2004hlls -aF[?2004l
+
+./	../	arena/	box*	scroll	spire/
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 .rift % [K[?2004hccd arena[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 arena % [K[?2004hlls -aF[?2004l
+
+./	../	pit/	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 arena % [K[?2004hccd pit[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena/pit
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % [K[?2004hlls -aF[?2004l
+
+./		drum		nyarlathotep*	wizard-light*
+../		drummer*	scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena/pit
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % [K[?2004hccat scroll[?2004l
+
+
+# You have entered the chamber of
+# Nyarlathotep, the crawling chaos.
+#
+# Nyarlathotep, older than the old
+# gods themselves, has been waiting for you.
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/.rift/arena/pit
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 pit % [K[?2004heexit[?2004l
+
+
+Saving session...
+...saving history...truncating history files...
+...completed.
+Deleting expired sessions...none found.
+
+Script done on Thu Sep 17 15:53:58 2026
+Script started on Thu Sep 17 16:02:24 2026
+Restored session: Thu Sep 17 15:53:58 EDT 2026
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/ds210-fa26-project-1
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 ds210-fa26-project-1 % [K[?2004hccd ~/bashcrawl/en 
+[Kt
+trance[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls[?2004l
+
+cellar	chapel	scrap	scroll	vault
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls -a[?2004l
+
+.		.functions	cellar		scrap		vault
+..		.rift		chapel		scroll
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls -F[?2004l
+
+cellar/	chapel/	scrap	scroll	vault/
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd cellar[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hlls[?2004l
+
+armoury		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004haaliad  s ls = ls   'ls -F'[?2004l
+
+zsh: ls -F not found
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hlls -F[?2004l
+
+armoury/	scroll		treasure*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hccd armoury[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hlls[?2004l
+
+chamber		potion		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hlls-  -F[?2004l
+
+chamber/	potion*		scroll		treasure*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hllbl ln[?2004l
+
+usage: ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file [target_file]
+       ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file ... target_dir
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hccd chamber[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hlln[?2004l
+
+usage: ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file [target_file]
+       ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file ... target_dir
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hlls [?2004l
+
+corpse.UmV	scroll		spell		statue		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hlls -F[?2004l
+
+corpse.UmV*	scroll		spell*		statue*		treasure*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hccd c  ttree[?2004l
+
+.
+├── corpse.UmV
+├── scroll
+├── spell
+├── statue
+└── treasure
+
+1 directory, 5 files
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hccd entrance[?2004l
+
+cd: no such file or directory: entrance
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hccd 1 ` ~/bashcrawl/entrance[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls[?2004l
+
+cellar	chapel	scrap	scroll	vault
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls -F[?2004l
+
+cellar/	chapel/	scrap	scroll	vault/
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls[?2004l
+
+cellar	chapel	scrap	scroll	vault
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlln[?2004l
+
+usage: ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file [target_file]
+       ln [-s [-F] | -L | -P] [-f | -i] [-hnv] source_file ... target_dir
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd portal       c  lln -s ./. rift portal3[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls[?2004l
+
+cellar	chapel	portal3	scrap	scroll	vault
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004heexit[?2004l
+
+
+Saving session...
+...saving history...truncating history files...
+...completed.
+
+Script done on Thu Sep 17 16:05:53 2026
+Script started on Thu Sep 17 16:07:47 2026
+Restored session: Thu Sep 17 16:05:53 EDT 2026
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/ds210-fa26-project-1
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 ds210-fa26-project-1 % [K[?2004hccd ` ~/bashcrawl/en 
+[Kt
+trance[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls[?2004l
+
+cellar	chapel	portal3	scrap	scroll	vault
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hlls -a[?2004l
+
+.		.functions	cellar		portal3		scroll
+..		.rift		chapel		scrap		vault
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 entrance % [K[?2004hccd cellar[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hlls[?2004l
+
+armoury		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hccd armoury[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hlls[?2004l
+
+chamber		potion		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hccd / tre   ..[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hlls[?2004l
+
+armoury		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 cellar % [K[?2004hccd armoury[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hlls[?2004l
+
+chamber		potion		scroll		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hlls -aF[?2004l
+
+./		chamber/	scroll
+../		potion*		treasure*
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 armoury % [K[?2004hccd chame ber[?2004l
+
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004hlls[?2004l
+
+corpse.UmV	scroll		spell		statue		treasure
+[1m[7m%[27m[1m[0m                                                                               
+ 
+]7;file://crc-dot1x-nat-10-239-23-3.bu.edu/Users/jhofe1/bashcrawl/entrance/cellar/armoury/chamber
+[0m[27m[24m[J(base) jhofe1@crc-dot1x-nat-10-239-23-3 chamber % [K[?2004heexit[?2004l
+
+
+Saving session...
+...saving history...truncating history files...
+...completed.
+
+Script done on Thu Sep 17 16:09:33 2026
