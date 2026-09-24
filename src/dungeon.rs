@@ -16,14 +16,12 @@ pub const AVIARY_ANIMAL: &str = "Penguin";
 /// The name the writing on the wall gives the nursery. Five words.
 pub const NURSERY_NAME: &str = "Nursery of the Still Dead";
 
-HEAD
-/// The object in the stronghold whose material form you have to free. One word.
-pub const STRONGHOLD_TREASURE: &str = "Goblet";
+
 
 /// The object in the stronghold whose material form you free by adding orbs.
 /// One word. (Renamed from STRONGHOLD_TREASURE: the old wording did not say
 /// whether we meant the thing you free or the things you add.)
- upstream/main
+pub const STRONGHOLD_OBJECT: &str = "Goblet";
 
 /// The name of the thing waiting in the pit. One word.
 pub const FINAL_BOSS: &str = "Nyarlathotep";
