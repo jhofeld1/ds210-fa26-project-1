@@ -63,10 +63,7 @@ pub fn linear(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
     let range = min..max;
     for i in range {
         if keeper.ask_if_equal(i) {
-            return i;
-        
-        
-            
+            return i;       
         
     }
 
@@ -77,8 +74,19 @@ pub fn linear(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
 /// Halve the range at each step: ask whether the number is above the midpoint,
 /// discard the half that cannot contain it, and repeat.
 pub fn binary(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
-    // YOUR SOLUTION GOES HERE.
-    todo!("binary")
+    let mut lo = min;
+    let mut hi = max - 1;
+    
+while lo < hi {
+    let midpoint = lo + (hi - lo) / 2;
+
+    if keeper.ask_if_greater(midpoint) {
+        lo = midpoint + 1;
+    } else {
+        hi = midpoint
+    }
+}
+    lo
 }
 
 /// How far `jump` moves on each step forward.
@@ -98,7 +106,7 @@ pub fn jump(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
 /// asking outright whether the midpoint is the number. Finishes in a single
 /// question when it guesses right on the first try.
 pub fn lucky(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
-    // YOUR SOLUTION GOES HERE.
+   //YOUR SOLUTION GOES HERE.
     todo!("lucky")
 }
 
