@@ -122,8 +122,24 @@ pub fn jump(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
 /// asking outright whether the midpoint is the number. Finishes in a single
 /// question when it guesses right on the first try.
 pub fn lucky(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
+    let mut lo = min;
+    let mut hi = max - 1;
 
-    todo!("lucky")
+    while lo < hi {
+        let midpoint = lo + (hi - lo) / 2;
+
+        if keeper.ask_if_equal(midpoint) {
+            return midpoint;
+        }
+
+        if keeper.ask_if_greater(midpoint) {
+            lo = midpoint + 1;
+        } else {
+            hi = midpoint - 1;
+        }
+    }
+
+    lo
 }
 
 // ---------------------------------------------------------------------------
