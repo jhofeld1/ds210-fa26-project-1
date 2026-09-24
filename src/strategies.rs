@@ -59,8 +59,19 @@ pub fn random(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
 /// Honest answers mean one of them always is. Decide what to do if the loop ends
 /// anyway, and say why: see "What if you run out of numbers?" in the handout.
 pub fn linear(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
-    // YOUR SOLUTION GOES HERE.
-    todo!("linear")
+   
+    let range = min..max;
+    for i in range {
+        if keeper.ask_if_equal(i) {
+            return i;
+        
+        
+            
+        
+    }
+
+   }
+    unreachable!("Linear search has failed to find the number")
 }
 
 /// Halve the range at each step: ask whether the number is above the midpoint,
