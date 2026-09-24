@@ -90,7 +90,7 @@ while lo < hi {
 }
 
 /// How far `jump` moves on each step forward.
-pub const STRIDE: u32 = 1;
+pub const STRIDE: u32 = 10;
 
 /// Step forward `STRIDE` at a time until the number is behind you, then walk back
 /// through the numbers you skipped.
@@ -98,15 +98,31 @@ pub const STRIDE: u32 = 1;
 /// Like `linear`, this should always find the number inside the loop, but the
 /// compiler can't know that, so you still have to say what happens if the loop ends
 pub fn jump(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
-    // YOUR SOLUTION GOES HERE.
-    todo!("jump")
+    let mut i = min;
+
+    while i < max {
+        if keeper.ask_if_greater(i){
+            i += STRIDE;
+            i = i.min(max - 1);
+        } else {
+            if i == min { return i; }
+            let start = i.saturating_sub(STRIDE) + 1;
+
+            for j in start..=i {
+                if keeper.ask_if_equal(j) {
+                    return j;
+                }
+            }
+        }
+    }
+    unreachable!("Jump search has failed to find the mystery number ")
 }
 
 /// Halve the range like `binary`, but spend one extra question at each step
 /// asking outright whether the midpoint is the number. Finishes in a single
 /// question when it guesses right on the first try.
 pub fn lucky(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
-   //YOUR SOLUTION GOES HERE.
+
     todo!("lucky")
 }
 
