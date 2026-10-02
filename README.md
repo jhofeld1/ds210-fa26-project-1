@@ -93,23 +93,41 @@ repo and the graders read it too.
 Two to three sentences per question unless the handout says otherwise.
 
 ### 1. Which strategy is best
+According to plot.png, which includes linear, random, binary, lucky, and jump, binary is the best because the curve stays the lowest among the strategies plotted which means it uses the fewest questions on average. My "is_better_than" rule says that the strategy with the lower mean is better, and for equal means, it compares worst-case question count, with the lower worst-case being better. This rule of means agrees with the plot for strategies shown there, while the table shows clever doing the best with an overall mean of 5.73.
 
 ### 2. Linear, as a function of n
+If max = 110, linear takes 110 questions in the worst case. If max = 120, it takes 120 questions. Therefore in general, the worst-case is f(n) = n. 
 
 ### 3. Binary, as a function of n
+These steps happen at powers of 2: 1,2, 4, 8, 16, 32, 64. The next and eighth step should happen at 128. From this we can deduce that the binary's cost function is f(n) = ceiling(log2(n)) where log2 is log base 2.
 
 ### 4. Jump: its shape, and the stride you picked
+From the plot we can see that the jump search has a staircase-like shape between linear and binary. This happens because it jumps by a fixed amount and then uses linear search within the final interval. I used STRIDE = 10. Changing the stride changes both how often it has to jump, and how long the linear search is after the jumps.
 
 ### 5. Lucky vs binary
-
+Lucky's extra question is the equality question. If the answer is no to this question, it only elimantes one number while a no to binary's greater-than question eliminates about half of the remaining possibilities. Because the equality question generally gives much less information, luck's mean ends up higher. 
 ### 6. The best column
+The reason why linear, lucky, and random can finish in one question is because their first question can directly guess the secret. Binary and jump cannot because their first question only asks whether the secret is greater than some value, which narrows the possibilities, but does not identify an exact number.
 
 ### 7. Would `ask_if_even` beat binary
+The question "ask_if_even" would split the remaining possibilities into even and odd numbers, which is roughly a 50/50 split. Binary already asks questions that split the search space into about half, so "ask_if_even" would not consistently provide an advantage over the binary search. 
 
 ### 8. Why `clever` is not on the plot
+Clever is excluded from the plot because its performance relies on the dealer's history and not just on the max. If it were on the plot, it would tend to behave more like binary early on and later improve as more previously used numbers are ruled out. 
 
 ### 9. Something that failed at first, and how you adapted
+Originally, I wrote my "is_better_than" function so that it compared mean question count first and then used best-case question count as a tiebreaker, and I answered question 1 using that logic. While working through the writeup (especially question 6), I realized that this choice did not make much logical sense because a strategy can have a very low best case just by getting lucky and asking a number-specific question. I then changed the tiebreaker to worst-case question count instead. 
 
 ### 10. The September 21 merge
+When the changes conflicted from the merge, I kept the updated naming and structure from the new base repo, but kept the values I had already found from checkpoint one. For example, I used the new STRONGHOLD_OBJECT name with my "Goblet" value, and I checked tests,rs to confirm the correct name before running the tests to make sure the merge worked. 
+
 
 ### AI citation
+The model I used was Open AI's ChatGPT. I used the model to: 
+
+1. Help me navigate the merge from checkpoint 
+
+2. Break down the directions into very simple instructions so that I could map out exactly what I needed to build before writing a line of code
+
+3. Debugging my code when I faced issues, errors, and failed tests. 
+

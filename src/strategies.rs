@@ -108,15 +108,15 @@ pub fn jump(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
             if i == min { return i; }
             let start = i.saturating_sub(STRIDE) + 1;
 
-            for j in start..=i {
-                if keeper.ask_if_equal(j) {
-                    return j;
+            return linear(keeper, start, i + 1);
                 }
-            }
-        }
     }
     unreachable!("Jump search has failed to find the mystery number ")
-}
+    }
+
+
+
+
 
 /// Halve the range like `binary`, but spend one extra question at each step
 /// asking outright whether the midpoint is the number. Finishes in a single
@@ -149,21 +149,47 @@ pub fn lucky(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
 /// How many numbers between `lo` and `hi`, both included, could still be the
 /// secret?
 pub fn possible_count(keeper: &SecretKeeper, lo: u32, hi: u32) -> u32 {
-    // YOUR SOLUTION GOES HERE.
-    todo!("possible_count")
+    let mut count = 0;
+
+    for i in lo..=hi {
+        if keeper.is_still_possible(i) {
+            count += 1;
+        }
+    }
+
+    count
 }
 
 /// The first number in `lo..=hi` that could still be the secret. `None` when
 /// every number in the range has already been used.
 pub fn first_possible(keeper: &SecretKeeper, lo: u32, hi: u32) -> Option<u32> {
-    // YOUR SOLUTION GOES HERE.
-    todo!("first_possible")
+    
+
+    for i in lo..=hi {
+        if keeper.is_still_possible(i) {
+            return Some(i);
+        } 
+    }
+    None
 }
+
+
 
 /// Halve the range like `binary`, but stop as soon as only one number in it is
 /// still possible. A dealer never repeats a secret until it has used every
 /// number, so the more games you play, the more of the range is ruled out.
 pub fn clever(keeper: &mut SecretKeeper, min: u32, max: u32) -> u32 {
-    // YOUR SOLUTION GOES HERE.
-    todo!("clever")
+    let mut lo = min; 
+    let mut hi = max - 1;
+
+    while possible_count(keeper, lo, hi) > 1 { 
+        let midpoint = lo + (hi - lo) / 2;
+
+        if keeper.ask_if_greater(midpoint) {
+            lo = midpoint + 1;
+        } else {
+            hi = midpoint;
+        }
+    }
+    first_possible(keeper, lo, hi).unwrap()
 }
